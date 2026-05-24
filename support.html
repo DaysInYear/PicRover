@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="color-scheme" content="light">
+    <title>PicRover - 技术支持</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #000000;
+            background-color: transparent;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: transparent;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 24px;
+            text-align: center;
+            color: #000000;
+            font-weight: 600;
+            margin: 0;
+        }
+        h2 {
+            font-size: 20px;
+            margin: 25px 0 15px;
+            color: #000000;
+            font-weight: 500;
+        }
+        h3 {
+            font-size: 18px;
+            margin: 20px 0 10px;
+            color: #000000;
+            font-weight: 500;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+            color: #000000;
+        }
+        ul {
+            margin: 10px 0 20px 20px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #000000;
+        }
+        .contact {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #000000;
+        }
+        .faq-item {
+            margin: 15px 0;
+        }
+        .faq-question {
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        .feature-section {
+            margin: 20px 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px 30px;
+        }
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        .feature-index {
+            width: 32px;
+            height: 32px;
+            line-height: 32px;
+            text-align: center;
+            border: 1px solid #000000;
+            border-radius: 16px;
+            flex-shrink: 0;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .feature-text {
+            flex: 1;
+        }
+        .feature-title {
+            font-weight: 500;
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
+        .feature-desc {
+            font-size: 14px;
+            color: #333333;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 22px 8px;
+            }
+            .feature-section {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>PicRover App 技术支持</h1>
+        </div>
+
+        <p>欢迎使用 PicRover！PicRover 是一款面向 iOS 的多工作区网页图片识别与下载工具。您可以在多个网页工作区中浏览网页、识别图片、按同组规则选择图片，并将选中的图片下载到设备本地。</p>
+
+        <h2>一、核心功能</h2>
+        <div class="feature-section">
+            <div class="feature-item">
+                <div class="feature-index">1</div>
+                <div class="feature-text">
+                    <div class="feature-title">多工作区浏览</div>
+                    <p class="feature-desc">工作区 A、B、C 相互独立，适合同时处理不同网页来源。</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-index">2</div>
+                <div class="feature-text">
+                    <div class="feature-title">快速识别与深度识别</div>
+                    <p class="feature-desc">快速识别扫描当前页面，深度识别会自动滚动页面以触发懒加载图片。</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-index">3</div>
+                <div class="feature-text">
+                    <div class="feature-title">图片分组选择</div>
+                    <p class="feature-desc">可查看所有候选图片，也可点选样本图后按同组规则扩选相似图片。</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-index">4</div>
+                <div class="feature-text">
+                    <div class="feature-title">本地下载管理</div>
+                    <p class="feature-desc">图片保存到 Documents/PicRover 目录，可在下载管理页查看文件夹和占用空间。</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>二、常见问题</h2>
+        <div class="faq-item">
+            <p class="faq-question">1. 为什么有些网页识别不到图片？</p>
+            <p>部分网站会使用复杂脚本、登录校验、加密接口或延迟加载。请先等待页面加载完成，再尝试深度识别。如果网页本身禁止访问图片资源，PicRover 也可能无法获取。</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-question">2. 快速识别和深度识别有什么区别？</p>
+            <p>快速识别不会滚动页面，适合图片已经出现在 DOM 中的网页。深度识别会分段滚动页面，帮助触发懒加载图片，适合长页面、相册页或需要滚动才加载内容的网站。</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-question">3. 下载的图片在哪里？</p>
+            <p>下载文件会保存到应用 Documents/PicRover 目录中。您可以在 PicRover 的下载管理页查看，也可以通过系统“文件”App 或 Finder 文件共享访问。</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-question">4. 为什么图片预览成功但下载失败？</p>
+            <p>部分网站会对 Referer、Cookie、登录状态、请求频率或图片链接有效期进行限制。请确认网页仍然可访问，并尝试降低下载并发、增加下载间隔或重新打开网页后再次下载。</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-question">5. 如何调整某个网站的识别方式？</p>
+            <p>首次在某个网站点击“开始识别”时，可以选择快速识别或深度识别。之后可在通用设置中的网站识别与下载配置里修改该网站的识别模式、自动翻页、过滤和下载参数。</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-question">6. PicRover 会自动判断图片版权吗？</p>
+            <p>不会。PicRover 只提供图片识别、选择和下载能力。请您确认图片来源、网站规则和权利授权，合法合规地保存和使用图片。</p>
+        </div>
+
+        <h2>三、问题反馈渠道</h2>
+        <ul>
+            <li>官方邮箱：daysinyear@foxmail.com（通常会在工作日 24 小时内回复）。</li>
+            <li>版本更新：请关注 App Store 中 PicRover 的版本更新，我们会持续修复已知问题并优化识别和下载体验。</li>
+        </ul>
+
+        <h2>四、反馈时建议提供的信息</h2>
+        <ul>
+            <li>出现问题的网页地址或网站名称。</li>
+            <li>使用的工作区、识别模式、是否开启自动翻页下载。</li>
+            <li>问题现象截图、失败提示或下载失败的图片链接示例。</li>
+            <li>设备型号、iOS 版本和 PicRover 版本。</li>
+        </ul>
+
+        <div class="contact">
+            <h2>五、联系我们</h2>
+            <p>若您的问题未在上述内容中解决，可通过以下方式获取一对一技术支持：</p>
+            <ul>
+                <li>技术支持邮箱：daysinyear@foxmail.com</li>
+                <li>服务时间：周一至周日 9:00-22:00（法定节假日除外）</li>
+                <li>App 版本支持：iOS 15.0 及以上版本</li>
+            </ul>
+            <p style="margin-top: 15px;">感谢您使用 PicRover，我们会持续优化网页图片识别、分组选择和下载管理体验。</p>
+        </div>
+    </div>
+</body>
+</html>
